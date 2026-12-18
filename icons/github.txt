@@ -1,0 +1,63 @@
+title: GitHub
+group: Cloud and DevOps
+color: #181717
+source: Simple Icons, github
+guidelines: https://github.com/logos
+
+== 24 ==
+         ------
+      /*xxoooooox\
+     *xxoooooooooox
+   /xxxoooooooooo%%o\
+   xxxoooooooooo%%%%%
+  *xx/--oooooo%%--x%%o
+ /xoo|  ---  --   |%%%\
+ xooo|            |%%%%
+|oooo|            |%%##|
+|ooox              %###|
+xooo|              |###%
+oooo|              |####
+oooo|              |####
+oooo|              |####
+xoo%o              %###%
+|o%%%\            /###@|
+|%%%%%\          /###@@|
+ x%|-o%%\\    //###@@@%
+ \%%\\%%#|    |###@@@@/
+  \%%  -/      ##@@@@/
+   \%x         #@@@@/
+    \#%%%      @@@@/
+     \%##      @@#/
+       -/      \-
+
+== 16 ==
+     *o%%o*
+   *@@@@@@@@*
+  o@@@@@@@@@@o
+ x@#o@@@@@@o#@x
+ @@o     +  o@@
+x@@o        o@@x
+#@@          @@#
+@@@          @@@
+@@@          @@@
+#@@          @@#
+o@@%        %@@o
++@x##x    x#@@@+
+ %@+#@    @@@@%
+  #%      @@@#
+   #@@    @@%
+    *%    %*
+
+== 12 ==
+    o@@o
+  o@@@@@@o
+ o@o@@@@o@o
++@o      o@+
+o@o      o@o
+@@        @@
+@@        @@
+@@o      o@@
++@oo    o@@+
+ @+o+  o@@@
+  @+   +@@
+   o+  +o

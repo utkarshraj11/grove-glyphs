@@ -1,0 +1,62 @@
+title: Express
+group: Frameworks
+color: #0A0A0A
+source: Simple Icons, express
+
+== 24 ==
+
+
+
+**********x
+x         \x
+x          \\
+x           x\
+x    /xox\   o     -
+x   /o/  \x  \o   /|
+x   o/    o|  \| /o
+x  |x     /|   * %
+x  |||/--*xo    o/
+o  || -----/   /*|
+o  |x      \  /o |\
+o   o\    x|  %   %\
+o   \o\  /o  o/    %
+o    \o%o-  \-     \%
+o                   \\
+o                    #\
+o                    /@
+xxxooooooooooooo%%%%%%%/
+
+
+
+
+== 16 ==
+
+
+#%%%%%%x
+o      x+
+o    +  %
+o  %x*%  %  o
+o **   o +x**
+o o ***#   o
+o o       %+
+o **   o o  o
+o  %x*% **  +x
+o    +       o+
+o             %
+#%%%%%%%%%%%%%%o
+
+
+
+== 12 ==
+
+@@@@@o
+@    @+
+@  @o @  +
+@ @ o@ @ @
+@+@oo@ +@
+@o@  o @o+
+@ @ +@oo @
+@  @@ +   @
+@         oo
+@@@@@@@@@@@o
+

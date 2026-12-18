@@ -1,0 +1,62 @@
+title: Distributed systems
+group: Concepts
+color: #86a873
+note: A grove, not one big tree
+
+== 24 ==
+          *xx*
+        /xooooo\
+        xoooooox
+        oooooooo
+        oooooooo
+  ---   oooooo%o   ---
+ *xoox  \oooo%%/  o%%%x
+/xoooox  \oo%%/  x%%%%#\
+xoooooo    oo    %%%%##%
+xoooooo    oo    %%#####
+*oooooo    oo    %#####o
+ ooooo/    oo    \#####
+  \ox/     oo     \%#/
+   o|      oo      |#
+   %|      o%      |#
+   %|      %%      |#
+   %|      %%      |#
+   %|      %%      |@
+   %|      %%      |@
+   %|      %%      |@
+   %|      %%      |@
+  /%\      %#      /@\
+%%%##########@@@@@@@@@@@
+%%##########@@@@@@@@@@@@
+
+== 16 ==
+      x@@x
+     x@@@@x
+     %@@@@%
+  +  %@@@@%  +
+*@@@  @@@@  @@@*
+@@@@%  ##  %@@@@
+@@@@%  oo  %@@@@
+x@@@+  oo  +@@@x
+ *@+   oo   +@*
+  @    oo    @
+  @    oo    @
+  @    oo    @
+  @    oo    @
+  @    oo    @
+xo@xxxx##xxxx@ox
+@@@@@@@@@@@@@@@@
+
+== 12 ==
+     @@
+    @@@@
+    @@@@
+o@@ +@@+ @@o
+@@@o ++ o@@@
+o@@  ++  @@o
+ o+  ++  +o
+ o   ++   o
+ o   ++   o
+ o   ++   o
+ o+  ++  +o
+@@@@@@@@@@@@

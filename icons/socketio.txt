@@ -1,0 +1,62 @@
+title: Socket.IO
+group: Frameworks
+color: #010101
+source: Simple Icons, socketdotio
+
+== 24 ==
+        -*xxox*-
+      /xxxx**xooo\
+    /xx*-      -xoo\
+   /xx/          \o%\
+  /xx              o%\
+  xx            \   %%
+ /x/           x    \%\
+ x*          /o|     o%
+|o|         /%/      |#|
+*o         /%o        #o
+xx        x%%/        %%
+ox       \\-/         o#
+ox         /-\\       o#
+ox        /%%o        %#
+xo        %%/         #o
+|o|      /%/         |@|
+ ox     |%/          %@
+ \%\    o           /@/
+  %%   \            ##
+  \%o              #@/
+   \%%\          /#@/
+    \%#o-      -%@@/
+      \###%o%%@@@/
+        -o%###o-
+
+== 16 ==
+     o#@@#o
+   o@o+  *%@o
+  %#        #%
+ o#          #o
+ @       +x   @
+oo      *#    oo
+#*     o@     +#
+@     *o*      @
+@      *o*     @
+#+     @o     +#
+oo    #*      oo
+ @   x+       @
+ o#          #o
+  %#        #%
+   o@o+  +o@o
+     o#@@#o
+
+== 12 ==
+   +o@@@+
+  @+    o@
+ @        @
+++     +  ++
+@     @    @
+@    o+    @
+@    +o    @
+@    @     @
+++  +     ++
+ @        @
+  @+    +@
+   +o@@o+

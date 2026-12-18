@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Grove Glyphs: developer icons drawn in characters</title>
+    <meta name="description" content="Open-source icons for developer tools, drawn in characters. Copy any of them as SVG or plain text, or redraw your own logo in the same style." />
+    <meta property="og:title" content="Grove Glyphs" />
+    <meta property="og:description" content="Open-source icons for developer tools, drawn in characters." />
+    <meta property="og:url" content="https://utkarshraj11.github.io/grove-glyphs/" />
+    <meta name="theme-color" content="#151412" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <!-- Same key and default as the portfolio, which shares this origin, so one choice covers both. -->
+    <script>
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t === 'system') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        else if (t !== 'light') t = 'dark';
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+    <link rel="preload" href="./fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><p style="max-width: 40rem; margin: 64px auto; padding: 0 24px">Grove Glyphs needs JavaScript to draw its icons. The set is also on <a href="https://github.com/utkarshraj11/grove-glyphs">GitHub</a>.</p></noscript>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>

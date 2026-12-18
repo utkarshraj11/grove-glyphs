@@ -1,0 +1,63 @@
+title: NumPy
+group: ML and AI
+color: #4DABCF
+source: Simple Icons, numpy
+guidelines: https://github.com/numpy/numpy/blob/main/branding/logo/logoguidelines.md
+
+== 24 ==
+          /**\
+        |*oooox\
+         \oooo/
+    /*x\   -x/  /ox\
+  /*xxooo\    |o%%%%x\
+  |xxooox/     \%%%%o/
+ -  \xx/  /xo\   -o/  -
+|xx\    /xoo%%o\    /o#|
+|ooo    \oo%%%o/   /%##|
+|ooo\     \oo/  -\ o###|
+|oooo   x-    -o%| o###|
+|oooo\  o%x  x%%%| o###
+|ooooo  o%%  %%%#| %#/
+|oooo%\ o%%  %###| \
+|oo/o%o %%%  ###%/   /#|
+|o%|\%%-%%%  #%/   /##@|
+|%%| o%o%%%  -   \ %#@@|
+|%%| \%%%%#    /#\ %@@@|
+ o%|  o%###  /###| %@@@|
+  -/  \####  ####| %@/
+       o###  ###@| \
+       \###  ##@@/
+        \%#  @@/
+          -  -
+
+== 16 ==
+      +%%+
+      #@@#
+  +%@* +* *#%+
+ +@@@@*   #@@@+
+** xx +#@* *x  +
+x@o  +@@@@*  %@x
+x@@    xx +x @@x
+x@@o o#  %@% @@*
+x@@@ o@x*@@% #+
+x@%@xo@x*@@o  x*
+x@*#@%@x*%+  @@x
+x@*+@@@x  xo @@x
+ #* #@@x+@@% @@+
+    +@@x*@@% x
+     %@x*@@x
+      ***x
+
+== 12 ==
+     oo
+   + oo +
+ o@@o  +@@+
++    o@+   +
+o@   @@   @o
+o@o o  o@+@o
+o@@ @oo@@ +
+o@@o@oo@+ oo
+o@ @@o  ++@o
+ o o@o+@@+@+
+    @oo@o
+     +++

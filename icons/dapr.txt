@@ -1,0 +1,62 @@
+title: Dapr
+group: Frameworks
+color: #0D2192
+source: Simple Icons, dapr
+
+== 24 ==
+
+
+
+         /xxxxxx\
+         |oooooo|
+         |oooo%%|
+         |ooo%%%|
+    /\  //oo%%%%\\
+    xx |xxxxoooooo|
+    xx
+  - xx  --      --     -
+/ooooo /%%%%\/%%%#o o#%#
+xo/\oo:%o-\%||%/-o#\o#//
+oo  oo:%| |%||#| |#*o#
+xox/%o %%-o%||#%-%# o#
+ xoxxx \o%-o-|#o#%/ \%
+             |#/
+             |#|
+             |#|
+             |#|
+              -
+
+
+
+
+== 16 ==
+
+
+      x###%
+      o@@@#
+      o@@@#
+   # %#####%
+  +@
+*##@ %#%+%%#+*%#
+@xx@x# @*@*x@x#
+#oo@*@*@*@oo#x%
+ oxx xox @oo +*
+         @+
+         @+
+         %
+
+
+
+== 12 ==
+
+     +++
+     @@@
+    +@@@
+  @ +++++
++o@ oo oo ++
+@ @o+o+o+o@
+oo@ @@+@@+@
+       o
+       o
+
+

@@ -1,0 +1,63 @@
+title: Python
+group: Languages
+color: #3776AB
+source: Simple Icons, python
+guidelines: https://www.python.org/community/logos/
+
+== 24 ==
+       /-xxooxx-
+      /xxxooooooo
+      |* \ooooooo|
+      *x /ooooooo|
+      *ooooooooo%|
+      /:+++|oo%%%|
+  /xxxxxxxooo%%%%|-oo\
+ *oooooooooo%%%%%||%%%o
+|oooooooooo%%%%%%||%%##|
+|ooooooooo%%%%%%%/x####|
+*ooooooo%%%%%%%%%:%####o
+xooooooo-------*:%#####%
+xooooox:/------o#######%
+xooooo:%%%%%%%#########%
+|oo%%|/%%%%%%##########|
+|o%%%|x%%%%%##########@
+ x%%%*x%%%%##########@o
+  \xx-o%%%##ooooooo%%/
+      o%####\****|
+      o##########|
+      o#######/ #|
+      |#######\ #|
+       o#####@@#%
+        --%###--
+
+== 16 ==
+    @@@@@@@
+   @@ @@@@@@
+   @@@@@@@@@
+        @@@@
+ @@@@@@@@@@@ oo
+@@@@@@@@@@@@ ooo
+@@@@@@@@@@@@ ooo
+@@@@@@@@@@@ oooo
+@@@@ ooooooooooo
+@@@ oooooooooooo
+@@@ oooooooooooo
+ @@ ooooooooooo
+    oooo
+    ooooooooo
+    oooooo oo
+     ooooooo
+
+== 12 ==
+   @@@@@
+  @ @@@@@
+  @@@@@@@
+     @@@@
+@@@@@@@@@ oo
+@@@@@@@@ ooo
+@@@ oooooooo
+@@ ooooooooo
+   oooo
+   ooooooo
+   ooooo o
+    ooooo

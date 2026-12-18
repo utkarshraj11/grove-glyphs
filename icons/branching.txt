@@ -1,0 +1,62 @@
+title: Branching
+group: Concepts
+color: #86a873
+note: A citrus sprig
+
+== 24 ==
+          /xx\
+         xoooox
+        |oooooo|
+  -**\  *oooooox
+ xxxxx\ |oooooo|
+/xxxxoo|\ooooo%/
+xxxoooo| \ooo%/
+xxooooo|  \o%/     --
+\oooooo|   %%    /%%%#\
+ xooooo\   %%    %%####\
+  ---xooo  %%   |%#####%
+      \%%o-%%   |######%
+       \o%%%%   |######|
+         o%%%  /%######
+          x%%\/###o##%/
+           %#%##%
+           ####/
+           ###/
+           ##/
+           ##
+           ##
+           ##
+           ##
+           %%
+
+== 16 ==
+      x@@x
+     +@@@@+
+ o#% x@@@@x
+o@@@#+@@@@+
+@@@@@ x@@x
+%@@@@  ##   #@%
+ #@@@* ##  #@@@%
+    #@o##  @@@@@
+     o@@#  @@@@%
+      *@#+@@#@#
+       #@@@+
+       #@%
+       ##
+       ##
+       ##
+       oo
+
+== 12 ==
+     @@
+    @@@@
+o@@+o@@o
+@@@o @@
+o@@o oo +@@+
+  +@ooo o@@@
+    o@o @@@o
+     oo@o++
+     o@+
+     oo
+     oo
+     ++

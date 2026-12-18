@@ -1,0 +1,62 @@
+title: Data structures
+group: Concepts
+color: #b4d19c
+note: A tree with fruit at every node
+
+== 24 ==
+          /xx\
+         *oooox
+        |oooooo|
+        |oooooo|
+        |oooooo|
+         oooooo
+         oooo%o
+        xo/  \%o
+       xo/    \%x
+    --/o/      \%\--
+   oooo|        |%##%
+  |oooox        o####|
+  |ooo%x        o####|
+  \oo%%/        \####/
+   |%%o          %##|
+   oo-%          #-%%
+  |%/ %|        |# \#|
+  |%  o%        %%  @|
+  oo  |%|      |#|  %#
+ /%|   %o      o#   |@\
+/%%|   o#%    %#%   |@@\
+%%%%  |###|  |#@@|  #@@@
+o%%o  |###|  |@@@|  #@@@
+\oo/   \%/    \#/   \##/
+
+== 16 ==
+      *##*
+      @@@@
+     *@@@@*
+      @@@@
+      @%%@
+     @*  *@
+  x%#x    x#%x
+ *@@@      @@@*
+ *@@@      @@@*
+  #@%      %@#
+  @x#      #x@
+ +# @+    +@ #+
+ ox xo    ox xo
+*@+ +@*  *@+ +@*
+@@o x@@  @@x o@@
+o@+ +#o  o#+ +@o
+
+== 12 ==
+     @@
+    o@@o
+    o@@o
+    oooo
+   o+  +o
+ o@@    @@o
+ o@@    @@o
+ +@+    +@+
+ o @    @ o
+ o o    o o
+@@ +@  @+ @@
+oo +@  @+ oo

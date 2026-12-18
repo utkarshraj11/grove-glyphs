@@ -1,0 +1,62 @@
+title: Flask
+group: Frameworks
+color: #3BABC3
+source: Simple Icons, flask
+
+== 24 ==
+
+
+          \
+       --ox
+     /xooox
+   /xoooooo
+/*xoooooooo
+xxooooooooo
+\oooooooooo
+ \oooooox-
+  oooox- --\
+  xo-  -x%%o
+     -o%%%%%
+   |o%%%%%/
+   |%%%%/  -%
+    \%/  /%%#o
+       /%%%###\
+      o%%%#####%\
+       o#########%---#@%
+        \########@@@@@@/
+         \-#####@@@%--
+            ------
+
+
+
+== 16 ==
+
+
+    +%@
+  x#@@@+
+o@@@@@@*
+%@@@@@@*
+ @@@@o
+ o@x x##
+   o@@@#
+  o@@#++x
+   %*+%@@*
+    %@@@@@x
+    +@@@@@@@%o@#
+      o@@@@@@%x
+         ++
+
+
+== 12 ==
+
+    +
+  o@@+
+o@@@@+
++@@@@
+ @o +@
+  o@@o
+  @o oo
+   o@@@o
+    @@@@@o@o
+     +ooo+
+

@@ -1,0 +1,77 @@
+{
+  "name": "grove-glyphs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Icons for developer tools, drawn in characters. Every icon is an SVG and plain text.",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Utkarsh Raj (https://utkarshraj11.github.io)",
+  "homepage": "https://utkarshraj11.github.io/grove-glyphs/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/utkarshraj11/grove-glyphs.git"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "ascii",
+    "developer",
+    "logos",
+    "react",
+    "cli"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "bin": "./dist/cli.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./svg/*": "./dist/svg/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "TRADEMARKS.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "gen": "node tools/gen.ts",
+    "draft": "node tools/draft.ts",
+    "dev": "node tools/gen.ts && vite",
+    "build": "node tools/gen.ts && tsc -p tsconfig.lib.json && node tools/svgs.ts",
+    "build:site": "node tools/gen.ts && tsc -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "typecheck": "node tools/gen.ts && tsc -p tsconfig.json",
+    "test": "node tools/gen.ts && node --test test/*.test.ts",
+    "sheet": "node tools/sheet.ts"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "packageManager": "pnpm@10.33.2",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "devicon": "2.18.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "simple-icons": "16.41.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}

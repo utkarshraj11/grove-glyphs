@@ -1,0 +1,62 @@
+title: Ollama
+group: ML and AI
+color: #000000
+source: Simple Icons, ollama
+
+== 24 ==
+      *x\      /ox
+     /x*x      xxo\
+     x/\o      o/\o
+     x| o\*oo-/o |%
+     x| xox--xoo |%
+     o\/o/    \%\/%
+    /oxx/      \x%%\
+    o/            \%
+   |x              o|
+   o|              |%
+   o| /x  -oo-  x\ |#
+   o| |o:o/  \o+%| |#
+   |x   \/ /\ \/   %|
+   |o|  |\ \/ /|  |#|
+   |x   \o\  /%/   o|
+   o|    \xooo/    |%
+   o|              |#
+   o|              |#
+   |o              %|
+   |%|            |@|
+   |%              @|
+   |o              %|
+   o|              |%
+   \o              %/
+
+== 16 ==
+    @x    x@
+   o*#    #*o
+   % o%@#%o %
+   %x#x  x#x%
+   #ox    xo#
+  %*        *%
+  @    ++    @
+  @ ox%**%xo @
+  %* * *+ * *%
+  %+ +x  x+ +%
+  @   +xx+   @
+  @          @
+  %*        *%
+  x*        *x
+  %          %
+  #          #
+
+== 12 ==
+  +@o  o@+
+  @o@@@@o@
+  @@@oo@@@
+  @@+  +@@
+ @o      o@
+ @+@@@@@@+@
+ o@ @oo@ @o
+ @o o@@o o@
+ @o      o@
+ o@      @o
+ o@      @o
+ oo      oo

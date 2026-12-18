@@ -1,0 +1,62 @@
+title: Ant Design
+group: Frameworks
+color: #0170FE
+source: Simple Icons, antdesign
+
+== 24 ==
+           xx
+          xoox
+         xooooo
+        xoo--ooo
+       xoo/  \ooo
+      xoo/    \%%x
+     xoo/      \%/
+    xoo/          /-
+   xoo/           %%%
+  xoo/    /xx\    \##%
+ xoo/    /%%%%\    \##%
+xoo|     x%%%%o     \##%
+xoo|     x%%%%o     |###
+ ooo\    \%%%%/    /###/
+  o%%\    \oo/    /###/
+   o%%\           %##/
+    o%%\          \-/
+     %%%\      /#\
+      %%#\    /##%
+       %##\  /###
+        %##--###
+         %#####
+          ####
+           %#
+
+== 16 ==
+       ##
+      #@@#
+     #@xx@#
+    #@x  x@%
+   #@x    xx
+  #@x       ##
+ #@x   %%   o@#
+#@x   %@@#   o@%
+#@x   #@@#   x@#
+ #@x   ##+  x@#
+  #@x       ##
+   #@x    xx
+    #@o  x@%
+     #@ox@#
+      #@@#
+       ##
+
+== 12 ==
+     oo
+    o@@o
+   o@  @o
+  o@    +
+ o@      @o
+o@   @@   @o
+o@   @@   @o
+ o@      @o
+  o@    +
+   o@  @o
+    o@@o
+     oo

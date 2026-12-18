@@ -1,0 +1,62 @@
+title: Cache
+group: Concepts
+color: #e0701a
+note: A crate within reach
+
+== 24 ==
+  /-*-    /**\    -x-\
+ /xxxxx  /oooo\  oo%%%\
+ *xxxxx\ oooooo /o%%%%o
+ xxxxxx*|oooooo|x%%%%%%
+ *xxxxo/\oooooo/\%%%%%o
+ \xxxoo/ xoooox \%%%%%/
+  \xox/   \oo/   \o%o/
+
+xxxxxxxxxxxxoooooooooooo
+oooooooooo%%%%%%%%%#####
+oooooooo%%%%%%%%%%######
+xxxxxxxxxoooooooooooo%%%
+
+
+xxxxxoooooooooooo%%%%%%%
+oo%%%%%%%%%%##########@@
+o%%%%%%%%%%##########@@@
+xoooooooooooo%%%%%%%%%%%
+
+
+oooooooooo%%%%%%%%%%%%##
+%%%%%##########@@@@@@@@@
+%%%##########@@@@@@@@@@@
+oooooo%%%%%%%%%%%%######
+
+== 16 ==
+ +#%+ +##+ +%#+
+ @@@@ @@@@ @@@@
++@@@@*@@@@*@@@@+
+ @@@# @@@@ #@@@
+  oo   oo   oo
+oooooooooooooooo
+@@@@@@@@@@@@@@@@
+################
+
+oooooooooooooooo
+@@@@@@@@@@@@@@@@
+################
+
+oooooooooooooooo
+@@@@@@@@@@@@@@@@
+################
+
+== 12 ==
+ o@  oo  @o
++@@@o@@o@@@+
+ @@o+@@+o@@
+  +  ++  +
+@@@@@@@@@@@@
+@@@@@@@@@@@@
+
+@@@@@@@@@@@@
+@@@@@@@@@@@@
+
+@@@@@@@@@@@@
+@@@@@@@@@@@@

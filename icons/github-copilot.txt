@@ -1,0 +1,63 @@
+title: GitHub Copilot
+group: ML and AI
+color: #000000
+source: Simple Icons, githubcopilot
+license: MIT
+
+== 24 ==
+
+
+        -*xooox-
+      /xooooooooo\
+     *oooooooooo%%x
+    xx-   \oo/   -oo
+   |o      xx      %|
+   |x      xx      o|
+   *x      oo      oo
+   xx      %%      oo
+   oo     /%%\     ##
+ /oooo---o%--%o---%%#%\
+/ooo -o%%o/  \o%#%- ###\
+xooo                ###%
+ooo%     x    o     ###@
+oo%%    |%|  |#|    ##@@
+o%%%    |%|  |#|    #@@@
+\%%%    \%/  \#/    @@@/
+ \%%\    -    -    /@@/
+   x%%--        --#@%
+    \-%#%o----o#@@-/
+       --%####%--
+
+
+
+== 16 ==
+
+      xoox
+    %@@@@@@%
+   @o**@@**o@
+  %*   xx   *%
+  #    oo    #
+  @+   ##   +@
+ o@#**%%%%**#@o
+o@%+oox  xoo+%@o
+@@%   *  *   %@@
+@@%  +@  @+  %@@
+%@%  +@  @+  %@%
+ o@*        *@o
+  +%@ox**xo@%+
+     *oooo*
+
+
+== 12 ==
+
+   +o@@o+
+  oo+@@+oo
+  +  ++  +
+ ++  ++  ++
+ oo  oo  oo
+o@ ++  ++ @o
+@@  o  o  @@
+@@  o  o  @@
+ oo      oo
+   oooooo
+

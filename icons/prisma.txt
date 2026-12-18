@@ -1,0 +1,62 @@
+title: Prisma
+group: Frameworks
+color: #2D3748
+source: Simple Icons, prisma
+
+== 24 ==
+           /x\
+          /oox
+          xooo|
+         /oo/*x
+         ooo \o|
+        xooo  xx
+       /ooox  |%|
+       oooo|   ox
+      /oooo|   |%
+     /oooo%     o|
+     xoo%%o     |%
+    /oo%%%x      %|
+    oo%%%%|      |#
+   xo%%%%%|       %|
+  /%%%%%%%        |#
+  o%%%%%%%         #|
+  x%%%%%%|         |#
+   %%%%%%|          #|
+   \%%%%#|          %#
+    o%%##        --%@%
+    \%##%     --#@#--
+     \##|  -o##%--
+      %##%##--
+      \#%--
+
+== 16 ==
+       x@
+       @@x
+      #@+@
+     *@@ ox
+     @@#  #
+    o@@o  o*
+   +@@@*   #
+   #@@@    %+
+  x@@@@    +#
+  @@@@%     %+
+ o@@@@o     +%
+  @@@@*      #
+  x@@@       oo
+   #@@    x%#o
+   +@#+o#%x
+    o@o*
+
+== 12 ==
+     +@
+     @o
+    o@ o
+   +@@ +
+   @@o  o
+  o@@+  o
+  @@@    o
+ o@@@    o
+ o@@o     o
+  @@o     @
+  +@+ +oo+
+   o@o

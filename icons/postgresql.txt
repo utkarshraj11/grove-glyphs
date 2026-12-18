@@ -1,0 +1,63 @@
+title: PostgreSQL
+group: Data
+color: #4169E1
+source: Simple Icons, postgresql
+guidelines: https://www.postgresql.org/about/policies/trademarks/
+
+== 24 ==
+   -+*+-- -***/xxxxx-
+  */   \*x/   \--   \x
+ *      *       \x    x
+|/     //        \x   \|
+||     *          \\  ||
++      *           x  ||
++      x\xx     /x/o  *|
+||     x -\|    |/\x  o
+|+     *   x    x  x  o
+ *     *   x    |\ x /|
+ *     *   x     x o o
+ \|   |+   x     \/-\/
+  *    x  //      ooo
+  x    |\ -       |%|
+  \\   |xx%|      |#/--\
+   x  /- --||     o +x%/
+   \x+xxx\ %|     #oo-
+    \- \xo-*|     -
+           \|    ||
+           ||    ||
+           ||    o
+            o    %
+            %   //
+             %%%/
+
+== 16 ==
+ :xxxx*xxx%xxx:
+:x   *+   :x  x:
+x    x      x  x
+x   +:      *: x
+x   *xo*   %o+ x
+x   * :x  :*+:+:
++:  *  x   x+:x
+ *  x  x   *+**
+ x  ++ x    %%
+ *:  %oo    oo*+
+  x oxo*:   o*%+
+  :x+oxo+   x:
+       +*  ++
+       :*  *
+        x  o
+        xxo+
+
+== 12 ==
+ @@@@@@@@@@
+@   o   o+ @
+@  o     @ @
+@  @@@  @@ @
+@  @ @  @o o
+o  @ @  o@@
+ o o @   @o
+ @ o@@   @@@
+  @@@@o  @o
+     +o o+
+      o @
+      @@@

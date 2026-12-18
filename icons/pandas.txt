@@ -1,0 +1,63 @@
+title: pandas
+group: ML and AI
+color: #150458
+source: Simple Icons, pandas
+guidelines: https://pandas.pydata.org/about/citing.html
+
+== 24 ==
+                 oo\
+         /\      oo|
+        |oo|     o%|
+        |oo|     %%|
+        |oo|     %%|
+        |oo|     %%|
+    /oo \xo/ %%\ %%|
+    |oo      %%| %%|
+    |oo  /\  %%| %%|
+    |oo |o%| %%| %%|
+    |oo \%%/ %%| %#|
+    |oo      \-  ##|
+    |o%  --      ##|
+    |%% |%%\ %#\ ##|
+    |%% |%%| ##| ##|
+    |%% |%%| \-/ ##|
+    |%% |%%|     ##|
+    |%% \%#/ %%\ ##/
+    |%%      ##|
+    |%%      ##|
+    |%#      ##|
+    |##      ##|
+    |##      \-/
+    \##
+
+== 16 ==
+           %@
+     +@x   %@
+     +@x   %@
+     +@x   %@
+   @% o+x@+%@
+   @% * x@+%@
+   @%+@xx@+%@
+   @% * +o %@
+   @% o+ * %@
+   @%+@xx@+%@
+   @%+@x + %@
+   @%+@x+o %@
+   @%   x@+
+   @%   x@+
+   @%   x@+
+   @%
+
+== 12 ==
+        oo
+    oo  oo
+    oo  oo
+  oo  oooo
+  oo++oooo
+  oo+ ++oo
+  oo++ +oo
+  oooo++oo
+  oooo  oo
+  oo  oo
+  oo  oo
+  oo

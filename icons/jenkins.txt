@@ -1,0 +1,64 @@
+title: Jenkins
+group: Cloud and DevOps
+color: #D24939
+source: Simple Icons, jenkins
+guidelines: https://www.jenkins.io/press/
+license: CC-BY-SA-3.0
+
+== 24 ==
+          -*xxxx-
+        /*x/    -x\
+      /+--        \\
+     /\ /          /\
+    /x*|    \     |x%
+    x/ /  /x/       -|
+   |/  +  \          x
+   *|  +            |*
+   |\  +      -  +  /|
+   |x--\     |o  * x\|
+   x/-*x          x  *
+   * --            \ *
+   x               x x
+   \\ \        /--- :*
+    \o|       /**+ox*
+     \|      | :++- o
+      x   +   \oo/ /|
+      /\  :+      /#\
+     /oo   /-   //#/%\
+   /o- \%--o%#%oo#-/ %\
+ /o/    \\-  \--o  x  %
+ o/       -   \\|  x  o
+ |\        \  /--%-\ -|
+ \oxxxxxxxx/:|#%%#-#/%
+
+== 16 ==
+      x%ooox
+    *x*    :o
+   *++      :%
+  +o++ x*   +o+
+  o  + :      *
+  x :    + + +*
+  %xx:  +x ++**
+  xx*       * *
+  x         *:*
+  +o*    +xxxx:
+   :* :  *** x
+    o  +  +:*o
+   xox:*o+*%#*x
+ xx  +xx+oo*:+*:
+:x     +  o*++*
+ %*****x:%x%oox
+
+== 12 ==
+    @@@@@+
+  +oo    @
+  @@ oo  o@
+ o+o      o
+ o@o  ooo+@
+ @o@     @o
+ o+     ooo
+  @o   @o@o
+   @ o oo@+
+  @@@@@@@@@+
+o@  +o @@o o
+o@ooo@o@@@@

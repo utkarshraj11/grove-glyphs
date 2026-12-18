@@ -1,0 +1,63 @@
+title: Node.js
+group: Frameworks
+color: #5FA04E
+source: Simple Icons, nodedotjs
+guidelines: https://nodejs.org/en/about/branding
+
+== 24 ==
+          /xx\
+        /xoxxox\
+       /ox/  \oo\
+     /xx/      \oo\
+   /xx*          x%o\
+  *xx/            \o%o
+ |x/                \%|
+ |x     -   --x--    %|
+ |x    |o  o%ooo%%   %|
+ |x    |o |%/   \%|  %|
+ |o    |% |%\    -/  %|
+ |o    |% \%%%ox-\   %|
+ |o    |%   --o%##\  #|
+ |o    |% -\     %#  #|
+ |o    |% o%     o#  #|
+ |o    |% \%%---o#/  #|
+ |o    |%  \o%##%/   #|
+ |%\   |%           /@|
+  o%o- /#         /%@%
+   \%%%#o        o@#/
+     ---       /##/
+        |%\  /#@/
+        \%#%%@%/
+          \##/
+
+== 16 ==
+      +##+
+    :%#++#%:
+   o@x    x@o
+ *@o        o@*
+ @:          :@
+ @   @ x@#@%  @
+ @   @:@:  #* @
+ @   @:##ox+  @
+ @   @  *x%@x @
+ @   @*@   x% @
+ @   @:%#%%@+ @
+ @:  @  :++  :@
+ *@ox@      o@*
+   x%*    x@o
+     *#++#%:
+      +##+
+
+== 12 ==
+    o@@o
+  +@@  @@+
+ @@o    o@@
+o@  + oo+ @o
+o@ +@@@@@+@o
+o@ +@@@@o @o
+o@ +@oo@@@@o
+o@ +@@@o@@@o
+o@ +@ @@o @o
+ @@@@   o@@
+   o@  @@+
+    o@@o

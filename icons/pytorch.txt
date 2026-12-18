@@ -1,0 +1,63 @@
+title: PyTorch
+group: ML and AI
+color: #EE4C2C
+source: Simple Icons, pytorch
+guidelines: https://github.com/pytorch/pytorch.github.io/blob/381117ec296f002b2de475402ef29cca6c55e209/assets/brand-guidelines/PyTorch-Brand-Guidelines.pdf
+
+== 24 ==
+           -
+          /o
+         /oo
+        /oox
+       /ooo   /o\
+      /ooo    |%o
+     /ooo      -
+    /ooo          /\
+   /ooo          |%%\
+   xoo            %#o
+  |oo/            \##|
+  |oo              %#|
+  xox              |#%
+  oo|              |##
+  o%|              |##
+  o%x              |#%
+  |%%              ##|
+  |%%\            /@@|
+   o%%            #@#
+   \%%o          %@@/
+    \%#%\      /#@@/
+     \###%----#@@@/
+      \%#####@@@#/
+        --%###--
+
+== 16 ==
+       x
+      x@
+     x@#  +
+    x@#  x@
+   x@#    +
+  *@#       @*
+  @@        #@
+ *@*        *@*
+ o@          @o
+ o@          @o
+ x@          @x
+ +@x        x@+
+  #@        @#
+  +@@*    +@@
+   +@@#%%#@@+
+     x#@@#x
+
+== 12 ==
+     +
+    +@
+   +@  o+
+  +@
+  @      @
+ oo      oo
+ @+       @
+ @        @
+ oo      oo
+  @      @
+  o@o  o@+
+    o@@o

@@ -1,0 +1,63 @@
+title: Terraform
+group: Cloud and DevOps
+color: #844FBA
+source: Simple Icons, terraform
+guidelines: https://www.hashicorp.com/brand
+
+== 24 ==
+ /-
+ |x*\
+ |xxx\
+ |xxxxx\
+ |xxxxoo -            \
+ |xxxooo:ox         /%|
+ |xooooo:ooo\     /%%%|
+ \xooooo:ooo%o\ /o%%%%|
+   xoooo:oo%%%%-%%%%%#|
+    \xoo:o%%%%%:%%%###|
+      \o\%%%%%%:%%####|
+        \%%%%%%:%#####/
+         |o%%%%:####%/
+        |o+\%%#:###/
+        |%%o:\#-#o
+        |%%%%\| -
+        |%%###%
+        |%#####|
+        |######|
+        |######|
+         \#####|
+          \%###|
+            \#@|
+              -/
+
+== 16 ==
+ %
+ @@x
+ @@@@
+ @@@@x#      +#
+ @@@@x@@o   %@@
+ *@@@x@@@@*@@@@
+   x@x@@@@x@@@@
+     +@@@@x@@@@
+      x#@@x@@%
+      @ox@x#*
+      @@@x
+      @@@@
+      @@@@
+      #@@@
+       x@@
+         o
+
+== 12 ==
+ o
+ @@+
+ @@@+     +
+ @@@o@o  @@
+  @@o@@o@@@
+   +o@@o@@@
+    +o@o@@+
+    o@o++
+    o@@o
+    o@@o
+     o@o
+       +

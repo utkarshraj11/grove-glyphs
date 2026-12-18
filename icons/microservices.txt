@@ -1,0 +1,62 @@
+title: Microservices
+group: Concepts
+color: #ffa449
+note: One orange, many segments
+
+== 24 ==
+        -*xxxx*-
+      /xxxxxxoooo\
+    /xxx-      -ooo\
+   /xx/   ----   \o%\
+  /xx/   xoooox   \o%\
+  xx/ -  \oooo/  - \%%
+ /x/ /o\  \oo/  /%\ \%\
+ xx  oox   oo   o%%  o%
+|o| /ooo\  \/  /%%%\ |#|
+*o  ooooo      %%%%%  #o
+xx  \---//    \\---/  %%
+ox                    %#
+ox                    %#
+xo  /---\\    //---\  #%
+xo  o%%%%      %####  #o
+|o| \%%%/  /\  \###/ |@|
+ oo  %%o   %%   %##  %@
+ \%\ \%/  /##\  \#/ /@/
+  %%\ -  /####\  - /##
+  \%%\   o####o   /#@/
+   \%%\   ----   /@@/
+    \%#%-      -#@#/
+      \####%%#@@@/
+        -o%###o-
+
+== 16 ==
+     o#@@#o
+   o@%*++*%@o
+  %#  *xx*  #%
+ o#   o@@o   #o
+ @ *@  @@  @* @
+o% @@x ** x@@ %o
+#**@@@    @@@**#
+@+            +@
+@+            +@
+#**@@@    @@@**#
+o% @@x ** x@@ %o
+ @ *@  @@  @* @
+ o#   o@@o   #o
+  %#  *xx*  #%
+   o@%*++*%@o
+     o#@@#o
+
+== 12 ==
+   oooooo
+ oo      oo
+ o  @@@@  o
+o @@ @@ @@ o
+o @@@  @@@ o
+o          o
+o          o
+o @@@  @@@ o
+o @@ @@ @@ o
+ o  @@@@  o
+ oo      oo
+   oooooo

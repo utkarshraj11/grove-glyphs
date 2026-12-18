@@ -1,0 +1,63 @@
+title: Docker
+group: Cloud and DevOps
+color: #2496ED
+source: Simple Icons, docker
+guidelines: https://www.docker.com/company/newsroom/media-resources/
+
+== 24 ==
+
+
+
+
+
+  /xxooooo\ oo%%x  x%%%%
+ xxooooooo| o%%%%xo%%%%#
+/xoooooooo| o%%%%%%%%%#%
+xooooooooox \%%%%%%%%##/
+oooooooooo%\ \%%%%%##%/
+oooooooo%%%o\   |%#
+ooooooo%%%%%%o--o##
+oooooo%%%%%%%%%%###
+ooooo%%%%%%%%%#####
+ooo%%%%%%%%%%######
+oo%%%%%%%%%%#######
+\%%%%%%%%%%#######/
+ o%%%%%%%%########
+  \%%%%%########/
+
+
+
+
+
+
+== 16 ==
+
+
+
+ *o%%%% %%o  o%%
+x@@@@@@ @@@@@@@@
+@@@@@@@ #@@@@@@#
+@@@@@@@o o%@@%o
+@@@@@@@@%*+@%
+@@@@@@@@@@@@%
+@@@@@@@@@@@@%
+@@@@@@@@@@@@o
+x@@@@@@@@@@@
+ *o%%%%%%%o
+
+
+
+
+== 12 ==
+
+
+ ++++ ++  ++
+o@@@@ @@@@@@
+@@@@@++@@@@+
+@@@@@@+ @+
+@@@@@@@@@+
+@@@@@@@@@+
+o@@@@@@@@
+ +++++++
+
+

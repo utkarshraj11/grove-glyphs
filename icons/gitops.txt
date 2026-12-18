@@ -1,0 +1,62 @@
+title: GitOps
+group: Concepts
+color: #b4d19c
+note: The sprig runs the record
+
+== 24 ==
+        -*xxxx*-
+      /xxxooooooo\
+    /xxx--    --ooo\
+   /xx/          \%%\
+  /xx/    /oo\    \%%\
+  xx/    /oooo\    \%%
+ /x/     |ooo%|     \%\
+ xx      |oo%%|      %%
+|o|       \%%/       |#|
+*o|        oo  o%%\  |#o
+xo         o% x%%%%   #%
+oo         %% o%%##   ##
+oo         %% %%##o   ##
+xo         %%%#o%o    #%
+xo|        %%#/      |#o
+|o|        %#/       |@|
+ oo        %%        #@
+ \%\       %%       /@/
+  %%\      %%      /@#
+  \%%\     %%     /@@/
+   \%%\    \/    /@@/
+    \%##--    --@@#/
+      \######@@@@/
+        -o%###o-
+
+== 16 ==
+     o#@@#o
+   o@#x**x#@o
+  %@*  ++  *@%
+ o@   *@@*   @o
+ @*   %@@%   *@
+o#    +@@+    #o
+#x     oo @@+ x#
+@*     ooo@@% *@
+@*     o%#@@* *@
+#x     o@#+   x#
+o#     o#     #o
+ @*    oo    *@
+ o@    oo    @o
+  %@*  **  *@%
+   o@#x**x#@o
+     o#@@#o
+
+== 12 ==
+   +o@@o+
+  @o    o@
+ @+  @@  +@
++o   @@   o+
+o    oo +  o
+@    ++@@+ @
+@    +o@@  @
+o    +@    o
++o   ++   o+
+ @+  ++  +@
+  @o    o@
+   +o@@o+

@@ -1,0 +1,62 @@
+title: Prometheus
+group: Cloud and DevOps
+color: #E6522C
+source: Simple Icons, prometheus
+
+== 24 ==
+        -*xxxx*-
+      /xxxo*ooooo\
+    /xxxoox ooooooo\
+   /xxxooo| xoxoo%%%\
+  /xxxoo-o| \o-o%%%%%\
+  xxxooo/-/  o o%%%%%%
+ /xooooo -   - \%%%%%%\
+ xooooox     :  %%%%%%#
+|oooooo|        |%%%%##|
+*oooooo         |%%####o
+xoooooo         |%#####%
+ooooooo|        |#######
+oooooxo|        %%o%####
+xoooo  /           %####
+xoo%%\            /####o
+|o%%%%\----------/####@|
+ o%%%%o/--------\%###@@
+ \%%%%|          |#@@@/
+  %%%%\----------/@@@#
+  \%%%%#%|----|%#@@@@/
+   \%%##o      %@@@@/
+    \%###\    /@@@#/
+      \###%--%@@@/
+        -o%###o-
+
+== 16 ==
+     o#@@#o
+   o@@@x@@@@o
+  %@@@@ ##@@@%
+ o@@@o# **@@@@o
+ @@@@*+   o@@@@
+o@@@@      @@@@o
+#@@@%      @@@@#
+@@@@#      @@@@@
+@@@o%     +%o@@@
+#@@o        o@@#
+o@@@oooooooo@@@o
+ @@@*      *@@@
+ o@@oxxxxxxo@@o
+  %@@#    #@@%
+   o@@x  x@@o
+     o#@@#o
+
+== 12 ==
+   +o@@o+
+  @@@+@@@@
+ @@@o oo@@@
++@@@    @@@+
+o@@o    o@@o
+@@@o    o@@@
+@@o+    +o@@
+o@@      @@o
++@@+    +@@+
+ @@o++++o@@
+  @@o  o@@
+   +o@@o+

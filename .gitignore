@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-site/
+src/generated/
+*.tsbuildinfo
+.DS_Store
+.claude/
+sheet.html

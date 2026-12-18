@@ -1,0 +1,64 @@
+title: Groovy
+group: Languages
+color: #4298B8
+source: Simple Icons, apachegroovy
+guidelines: https://www.apache.org/foundation/marks
+license: Apache-2.0
+
+== 24 ==
+
+
+
+
+
+
+           /\
+           ++
+     /xx  +  +
+     xx|  -  -
+ :  /|xx-x-xx-ooxoo\  +
+  +||xx*x*o-o-ooo-%||*
+    \xx\o*o -/ o:*-/
+    \: :---/----|%:o
+     \x/        |x*|
+      -  ++:+*+ |+-/
+     /:++      \-++
+     \/          \/
+
+
+
+
+
+
+
+== 16 ==
+
+
+
+
+       ++
+    o: ++
+   o%**++x+++
+:*oo%%%o%%%#@**:
+   %*ooxo*ox*+
+   xx++:  :%*+
+    +:+:++***
+   *+      +*
+
+
+
+
+
+== 12 ==
+
+
+
+     ++
+  o@ oo
++o@@@@@@@@o+
+  @o@@@@@@
+  o@ oo @@
+  oo    oo
+
+
+
