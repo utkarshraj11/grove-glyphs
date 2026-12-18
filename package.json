@@ -1,7 +1,6 @@
 {
   "name": "grove-glyphs",
   "version": "0.1.0",
-  "private": true,
   "description": "Icons for developer tools, drawn in characters. Every icon is an SVG and plain text.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Utkarsh Raj (https://utkarshraj11.github.io)",
@@ -21,7 +20,7 @@
   ],
   "type": "module",
   "sideEffects": false,
-  "bin": "./dist/cli.js",
+  "bin": { "grove-glyphs": "dist/cli.js" },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -51,7 +50,8 @@
     "preview": "vite preview",
     "typecheck": "node tools/gen.ts && tsc -p tsconfig.json",
     "test": "node tools/gen.ts && node --test test/*.test.ts",
-    "sheet": "node tools/sheet.ts"
+    "sheet": "node tools/sheet.ts",
+    "prepublishOnly": "pnpm test && rm -rf dist && pnpm build"
   },
   "peerDependencies": {
     "react": ">=18"

@@ -31,7 +31,7 @@ There are 68 so far: 54 tools, and 14 originals for ideas that have no logo, lik
 
 **On the website:** pick an icon, then copy it as SVG or plain text. You can also give it your own SVG and it's redrawn in the same characters, without leaving your browser.
 
-**As a package:** it isn't on npm yet. Until it is, clone this repo and run `pnpm install && pnpm build`. That gives you:
+**As a package:** `npm install grove-glyphs`
 
 ```tsx
 import { Docker } from 'grove-glyphs/react';
@@ -49,13 +49,13 @@ toText(docker, { cut: 12 });
 ```
 
 ```sh
-node dist/cli.js docker              # print it, in colour
-node dist/cli.js docker --cut 12     # smaller: 24, 16 or 12 characters across
-node dist/cli.js docker --svg > docker.svg
-node dist/cli.js list
+npx grove-glyphs docker              # print it, in colour
+npx grove-glyphs docker --cut 12     # smaller: 24, 16 or 12 characters across
+npx grove-glyphs docker --svg > docker.svg
+npx grove-glyphs list
 ```
 
-Plain files are in `dist/svg/`, named `docker-24.svg`, `docker-16.svg` and `docker-12.svg`.
+Plain files are in the package under `dist/svg/`, named `docker-24.svg`, `docker-16.svg` and `docker-12.svg`.
 
 ## Three sizes
 
@@ -102,7 +102,7 @@ You need Node 22.18 or newer and [pnpm](https://pnpm.io).
 | `tools/` | drafting icons and generating code |
 | `site/` | the website |
 
-To publish: remove `"private": true` from `package.json`. The website then starts offering the React and terminal versions too.
+To release: raise the version in `package.json`, then run `npm publish`. It tests and builds first.
 
 ## Licence
 
